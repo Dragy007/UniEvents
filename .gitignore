@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+.next/
+*.log
+.DS_Store
+coverage/
+.turbo/
+apps/api/.pgdata/
+docx_render_*/
+~$*.docx
+UniEvents_Webdev_Project_Progress.docx
+*.tmp
+*.tsbuildinfo
